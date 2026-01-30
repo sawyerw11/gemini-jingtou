@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 3D 镜头控图工具",
+  "description": "基于 Gemini 2.5 Flash Image 的 3D 镜头视角重绘工具，允许用户通过调整 3D 空间参数来改变图片的拍摄角度。",
+  "requestFramePermissions": []
+}
